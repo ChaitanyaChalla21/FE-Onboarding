@@ -1,0 +1,10 @@
+{
+  "name": "altius",
+  "$schema": "../node_modules/nx/schemas/project-schema.json",
+  "root": "apps/altius",
+  "sourceRoot": "apps/altius/src",
+  "projectType": "application",
+  "tags": [],
+  "// targets": "to see all targets run: nx show project altius --web",
+  "targets": {}
+}
